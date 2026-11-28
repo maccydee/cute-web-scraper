@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-server-8A2BE2.svg)](https://modelcontextprotocol.io)
 [![Tests](https://img.shields.io/badge/tests-331%20passing-brightgreen.svg)](#development)
+[![Listed on MCP ServerList](https://mcp-serverlist.com/api/badge/cute-web-scraper)](https://mcp-serverlist.com/mcp/cute-web-scraper)
 
 Ask in plain English. It fetches the pages, renders the JavaScript when needed, gets past the blocks, and hands back clean markdown or a queryable table — no selectors, no glue code.
 
